@@ -1,0 +1,12 @@
+# Runtime files — never commit
+change_buffer.jsonl
+migration_state.json
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,16 @@
+{
+    "source": {
+        "account_name": "<your-source-account>",
+        "resource_group": "rg-cosmos-mig-src",
+        "subscription": "<your-source-subscription-id>"
+    },
+    "target": {
+        "account_name": "<will-be-set-after-restore-and-move>",
+        "resource_group": "rg-cosmos-mig-tgt",
+        "subscription": "<your-target-subscription-id>"
+    },
+    "active_connection": "source",
+    "database": "migrationdb",
+    "collection_bookings": "bookings",
+    "collection_sessions": "sessions"
+}
